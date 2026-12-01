@@ -9,6 +9,10 @@
 // The joke: code that works on the first try is the most suspicious
 // thing a programmer ever sees — the twist lands on the last few words,
 // exactly where a one-liner's punchline belongs.
+//
+// The line is written with no trailing newline: the sealed gate counts
+// every character of /output/entry.txt against the 140 cap, so the file
+// must hold exactly the joke and nothing else.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
